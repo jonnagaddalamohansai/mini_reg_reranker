@@ -1,0 +1,34 @@
+[
+  {
+    "q": "What are the most common causes of industrial accidents?",
+    "expected_keywords": ["accident", "cause", "hazard", "unsafe"]
+  },
+  {
+    "q": "What safety measures are recommended when working with heavy machinery?",
+    "expected_keywords": ["machinery", "guard", "protective", "lockout"]
+  },
+  {
+    "q": "How does personal protective equipment (PPE) help prevent workplace injuries?",
+    "expected_keywords": ["ppe", "helmet", "gloves", "safety shoes"]
+  },
+  {
+    "q": "What is the difference between proactive and reactive safety management?",
+    "expected_keywords": ["proactive", "reactive", "preventive", "incident"]
+  },
+  {
+    "q": "Which international standards apply to machine safety in factories?",
+    "expected_keywords": ["iso", "iec", "standard", "13849"]
+  },
+  {
+    "q": "What are the key steps in a workplace risk assessment?",
+    "expected_keywords": ["risk", "assessment", "hazard", "evaluate"]
+  },
+  {
+    "q": "Why is lockout tagout (LOTO) important in maintenance work?",
+    "expected_keywords": ["lockout", "tagout", "energy", "isolation"]
+  },
+  {
+    "q": "How can training programs improve occupational safety?",
+    "expected_keywords": ["training", "awareness", "skill", "education"]
+  }
+]

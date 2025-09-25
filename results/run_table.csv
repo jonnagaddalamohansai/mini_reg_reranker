@@ -1,0 +1,4 @@
+question,baseline_top1,reranker_top1,improved
+"What are the common causes of industrial accidents?",OK,OK,0
+"What safety measures are required when working with heavy machinery?",MISS,OK,1
+...
